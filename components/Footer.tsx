@@ -1,4 +1,5 @@
 import Link from "next/link";
+import HomeDirectoryBadge from "@/components/HomeDirectoryBadge";
 import { BUSINESS } from "@/lib/site";
 
 /** Strips formatting for the tel: href while the visible text stays readable. */
@@ -50,23 +51,26 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col items-center border-t border-line py-10 text-center sm:py-12">
-          <p className="eyebrow text-sand">Independently Reviewed</p>
-          <a
-            href="https://www.theeroticreview.com/site_listing/refer.asp?c2l0ZV9pZD0xMDE3NDY2ODAy"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="View Carmen Gem on The Erotic Review"
-            className="mt-6 inline-flex h-[60px] max-w-full opacity-80 transition-opacity hover:opacity-100"
-          >
-            {/* Serve the official remote GIF directly so it remains untouched. */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="https://www.theeroticreview.com/site_listing/reviewed_seal.gif"
-              alt="The Erotic Review"
-              className="h-full w-auto max-w-full object-contain"
-            />
-          </a>
+        <div className="flex flex-wrap items-center justify-center gap-8 border-t border-line py-10 text-center sm:py-12">
+          <div className="flex min-w-0 flex-col items-center">
+            <p className="eyebrow text-sand">Independently Reviewed</p>
+            <a
+              href="https://www.theeroticreview.com/site_listing/refer.asp?c2l0ZV9pZD0xMDE3NDY2ODAy"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Carmen Gem on The Erotic Review"
+              className="mt-6 inline-flex h-[60px] max-w-full opacity-80 transition-opacity hover:opacity-100"
+            >
+              {/* Serve the official remote GIF directly so it remains untouched. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://www.theeroticreview.com/site_listing/reviewed_seal.gif"
+                alt="The Erotic Review"
+                className="h-full w-auto max-w-full object-contain"
+              />
+            </a>
+          </div>
+          <HomeDirectoryBadge />
         </div>
       </div>
     </footer>
