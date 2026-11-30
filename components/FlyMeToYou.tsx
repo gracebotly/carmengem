@@ -6,7 +6,7 @@ const TRAVEL_RATES = [
     destination: "USA",
     detail: null,
     duration: "6 hours minimum",
-    price: "$2,500",
+    price: "$2,000",
     travelFee: "$500",
   },
   {
@@ -14,7 +14,7 @@ const TRAVEL_RATES = [
     destination: "International",
     detail: "Flights of 6 hours or less",
     duration: "12 hours",
-    price: "$3,800",
+    price: "$3,000",
     travelFee: "$500",
   },
   {
@@ -22,7 +22,7 @@ const TRAVEL_RATES = [
     destination: "International",
     detail: "Long Distance",
     duration: "24 hours",
-    price: "$6,000",
+    price: "$5,000",
     travelFee: "$1,000",
   },
 ];
